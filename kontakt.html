@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt – Helixmayer Studios</title>
+<meta name="description" content="Kontakt zu Helixmayer Studios.">
+<link rel="icon" href="assets/img/logo-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo-icon.svg" alt="" width="48" height="48">
+      <span class="brand-text"><strong>HELIXMAYER</strong><span>STUDIOS</span></span>
+      <span class="visually-hidden"> – zur Startseite</span>
+    </a>
+    <nav class="main-nav" aria-label="Hauptmenü">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">Über uns</a></li>
+        <li><a href="lizenz.html">Lizenz</a></li>
+        <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        <li><a href="shop.html#warenkorb">Warenkorb <span class="cart-count" aria-hidden="true">0</span><span class="visually-hidden">(<span class="cart-label">0 Artikel</span>)</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="container">
+  <h1>Kontakt</h1>
+  <p class="tagline">Wenn Sie Fragen zum Spiel, zu Ihrer Bestellung oder zur Barrierefreiheit haben, helfen wir Ihnen gerne!</p>
+
+  <div class="grid">
+    <section class="card" aria-labelledby="direkt">
+      <h2 id="direkt" style="margin-top:0.2em">Direkter Kontakt</h2>
+      <dl class="facts">
+        <dt>Adresse</dt><dd>Helixmayer Studios GmbH, Leuchtturmgasse 7, 1060 Wien, Österreich</dd>
+        <dt>E-Mail</dt><dd><a href="mailto:office@helixmayer-studios.example">office@helixmayer-studios.example</a></dd>
+        <dt>Support</dt><dd><a href="mailto:support@helixmayer-studios.example">support@helixmayer-studios.example</a></dd>
+        <dt>Telefon</dt><dd><a href="tel:+4310000000">+43 1 000 00 00</a></dd>
+        <dt>Erreichbarkeit</dt><dd>Montag bis Freitag, 9–16 Uhr</dd>
+      </dl>
+      <p>Wir bemühen uns, so schnell wie möglich zu antworten.</p>
+    </section>
+  </div>
+
+  <section aria-labelledby="formular">
+    <h2 id="formular">Kontaktformular</h2>
+    <form id="contact-form" novalidate aria-labelledby="formular">
+      <div class="error-summary" tabindex="-1" hidden role="alert">
+        <h3>Bitte korrigieren Sie folgende Angaben:</h3>
+        <ul></ul>
+      </div>
+      <p>Pflichtfelder sind mit <span class="required" aria-hidden="true">*</span><span class="visually-hidden">Sternchen</span> markiert.</p>
+      <div class="field">
+        <label for="c-name">Name <span class="required" aria-hidden="true">*</span></label>
+        <input type="text" id="c-name" name="name" autocomplete="name" data-required="Bitte geben Sie Ihren Namen ein." required>
+      </div>
+      <div class="field">
+        <label for="c-email">E-Mail-Adresse <span class="required" aria-hidden="true">*</span></label>
+        <span class="hint" id="c-email-hint">Damit wir Ihnen antworten können.</span>
+        <input type="email" id="c-email" name="email" autocomplete="email" aria-describedby="c-email-hint" data-required="Bitte geben Sie eine gültige E-Mail-Adresse ein." required>
+      </div>
+      <div class="field">
+        <label for="c-betreff">Betreff</label>
+        <select id="c-betreff" name="betreff">
+          <option>Allgemeine Frage</option>
+          <option>Bestellung und Download</option>
+          <option>Technisches Problem</option>
+          <option>Barrierefreiheit</option>
+          <option>Datenschutz</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="c-nachricht">Nachricht <span class="required" aria-hidden="true">*</span></label>
+        <textarea id="c-nachricht" name="nachricht" data-required="Bitte geben Sie eine Nachricht ein." required></textarea>
+      </div>
+      <p class="hint">Wir verwenden Ihre Angaben nur zur Beantwortung Ihrer Anfrage und löschen sie 6 Monate nach Erledigung. Mehr dazu in der <a href="datenschutz.html#kontakt">Datenschutzerklärung</a>.</p>
+      <button type="submit" class="btn">Nachricht senden</button>
+    </form>
+    <div id="contact-success" class="success" hidden tabindex="-1">
+      <h3>Danke für Ihre Nachricht!</h3>
+      <p>In einem echten Betrieb würden wir uns so schnell wie möglich melden. <strong>Demo:</strong> Ihre Nachricht wurde nicht gesendet oder gespeichert.</p>
+    </div>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <section aria-labelledby="f-hilfe">
+        <h2 id="f-hilfe">Hilfe &amp; Kontakt</h2>
+        <ul>
+          <li><a href="kontakt.html">Kontaktformular</a></li>
+          <li><a href="mailto:support@helixmayer-studios.example">support@helixmayer-studios.example</a></li>
+          <li><a href="barrierefreiheit.html#feedback">Barriere melden</a></li>
+        </ul>
+      </section>
+      <section aria-labelledby="f-recht">
+        <h2 id="f-recht">Rechtliches</h2>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+          <li><a href="lizenz.html">Lizenzbedingungen</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><a href="medien.html">Medien &amp; Lizenzen</a></li>
+          <li><button type="button" class="link-button" data-open-consent>Cookie-Einstellungen</button></li>
+        </ul>
+      </section>
+      <section aria-labelledby="f-studio">
+        <h2 id="f-studio">Helixmayer Studios GmbH</h2>
+        <p>Leuchtturmgasse 7<br>1060 Wien, Österreich</p>
+      </section>
+    </div>
+    <p class="fiktiv"><strong>Hinweis:</strong> Es handelt sich um ein fiktives Unternehmen – Studienprojekt im Rahmen der Lehrveranstaltung Daten- und Informatikrecht, TU Wien. Es werden keine echten Produkte verkauft; Formulare, Bestellungen und Zahlungen sind nur simuliert. Alle Unternehmensdaten sind erfunden.</p>
+  </div>
+</footer>
+
+<dialog id="cookie-dialog" aria-labelledby="cookie-title" aria-describedby="cookie-desc">
+  <h2 id="cookie-title">Cookies &amp; Datenschutz</h2>
+  <p id="cookie-desc">Wir speichern technisch notwendige Daten in Ihrem Browser, zum Beispiel für den Warenkorb. Wenn Sie zustimmen, verwenden wir zusätzlich das Statistik-Programm Matomo. So sehen wir, wie unsere Website genutzt wird. Sie können Ihre Auswahl jederzeit unter „Cookie-Einstellungen“ unten auf der Seite ändern. Mehr Infos in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
+  <div id="cookie-settings" hidden>
+    <div class="check">
+      <input type="checkbox" id="consent-notwendig" checked disabled>
+      <label for="consent-notwendig"><strong>Notwendig</strong> – Warenkorb und Ihre Cookie-Auswahl. Immer aktiv.</label>
+    </div>
+    <div class="check">
+      <input type="checkbox" id="consent-statistik">
+      <label for="consent-statistik"><strong>Statistik</strong> – Matomo (auf unserem eigenen Server, IP-Adresse gekürzt). Speicherdauer: 13 Monate.</label>
+    </div>
+    <button type="button" class="btn btn-secondary" id="consent-save">Auswahl speichern</button>
+  </div>
+  <div class="btn-row">
+    <button type="button" class="btn" id="consent-all">Alle akzeptieren</button>
+    <button type="button" class="btn" id="consent-necessary">Nur notwendige</button>
+    <button type="button" class="btn btn-secondary" id="consent-settings-toggle" aria-expanded="false" aria-controls="cookie-settings">Einstellungen</button>
+  </div>
+</dialog>
+<div id="live-status" class="visually-hidden" role="status" aria-live="polite"></div>
+<script src="js/main.js" defer></script>
+</body>
+</html>

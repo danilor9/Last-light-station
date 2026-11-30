@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop – Helixmayer Studios</title>
+<meta name="description" content="Last Light Station und den Original Soundtrack kaufen.">
+<link rel="icon" href="assets/img/logo-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo-icon.svg" alt="" width="48" height="48">
+      <span class="brand-text"><strong>HELIXMAYER</strong><span>STUDIOS</span></span>
+      <span class="visually-hidden"> – zur Startseite</span>
+    </a>
+    <nav class="main-nav" aria-label="Hauptmenü">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="shop.html" aria-current="page">Shop</a></li>
+        <li><a href="about.html">Über uns</a></li>
+        <li><a href="lizenz.html">Lizenz</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="shop.html#warenkorb">Warenkorb <span class="cart-count" aria-hidden="true">0</span><span class="visually-hidden">(<span class="cart-label">0 Artikel</span>)</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="container">
+  <h1>Shop</h1>
+  <p class="tagline">Einmal kaufen, für immer spielen. Kein Abo, kein Konto, kein DRM.</p>
+
+  <section aria-labelledby="produkte">
+    <h2 id="produkte">Produkte</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="assets/img/keyart-sturm.svg" alt="" width="1600" height="900" loading="lazy">
+        <h3>Last Light Station – Spiel</h3>
+        <p class="price">14,99&nbsp;€</p>
+        <p>Vollversion als Download für Windows, macOS und Linux.</p>
+        <button type="button" class="btn" data-add="game">In den Warenkorb<span class="visually-hidden">: Spiel, 14,99 Euro</span></button>
+      </div>
+      <div class="card">
+        <img src="assets/img/konzept-insel.svg" alt="" width="1600" height="900" loading="lazy">
+        <h3>Spiel + Original Soundtrack</h3>
+        <p class="price">19,99&nbsp;€</p>
+        <p>Vollversion plus 14 Soundtrack-Titel in MP3 und FLAC. Sie sparen 1,99&nbsp;€.</p>
+        <button type="button" class="btn" data-add="bundle">In den Warenkorb<span class="visually-hidden">: Spiel und Soundtrack, 19,99 Euro</span></button>
+      </div>
+      <div class="card">
+        <img src="assets/img/konzept-tagebuch.svg" alt="" width="1600" height="900" loading="lazy">
+        <h3>Original Soundtrack</h3>
+        <p class="price">6,99&nbsp;€</p>
+        <p>14 Titel, 48 Minuten, MP3 (320 kbit/s) und FLAC.</p>
+        <button type="button" class="btn" data-add="ost">In den Warenkorb<span class="visually-hidden">: Soundtrack, 6,99 Euro</span></button>
+      </div>
+    </div>
+    <p>Alle Preise sind Endpreise mit 20&nbsp;% österreichischer Umsatzsteuer.</p>
+  </section>
+
+  <section aria-labelledby="demo">
+    <h2 id="demo">Kostenlose Demo</h2>
+    <p>Die Demo enthält die erste Nacht des Spiels (ca. 45 Minuten). Für den Download sind keine persönlichen Daten nötig.</p>
+    <p class="notice"><strong>Hinweis:</strong> Im Rahmen dieses Studienprojekts ist kein echter Download verfügbar.</p>
+  </section>
+
+  <section aria-labelledby="systemanforderungen">
+    <h2 id="systemanforderungen">Systemanforderungen</h2>
+    <div class="table-wrap" tabindex="0" role="region" aria-labelledby="systemanforderungen">
+      <table>
+        <caption class="visually-hidden">Mindestanforderungen je Betriebssystem</caption>
+        <thead><tr><th scope="col">Komponente</th><th scope="col">Windows</th><th scope="col">macOS</th><th scope="col">Linux</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Betriebssystem</th><td>Windows 10 (64 Bit)</td><td>macOS 12</td><td>Ubuntu 22.04 oder vergleichbar</td></tr>
+          <tr><th scope="row">Prozessor</th><td colspan="3">Dual-Core, 2 GHz</td></tr>
+          <tr><th scope="row">Arbeitsspeicher</th><td colspan="3">4 GB RAM</td></tr>
+          <tr><th scope="row">Grafik</th><td colspan="3">OpenGL 3.3 / integrierte Grafik ausreichend</td></tr>
+          <tr><th scope="row">Speicherplatz</th><td colspan="3">3 GB</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="cart-heading">
+    <h2 id="cart-heading" tabindex="-1"><span id="warenkorb">Warenkorb</span></h2>
+    <p id="cart-empty">Ihr Warenkorb ist leer.</p>
+    <ul class="cart-list" id="cart-list"></ul>
+
+    <div id="checkout" hidden>
+      <p class="total">Gesamt: <span id="cart-total">0,00&nbsp;€</span> <span class="hint">inkl. 20&nbsp;% USt.</span></p>
+
+      <h2 id="kasse">Kasse</h2>
+      <p class="notice"><strong>Demo-Kasse:</strong> Es gibt keine echte Zahlung. Ihre Daten werden nicht gesendet und nicht gespeichert. Sie kaufen als Gast und brauchen kein Kundenkonto.</p>
+
+      <form id="checkout-form" novalidate aria-labelledby="kasse">
+        <div class="error-summary" tabindex="-1" hidden role="alert">
+          <h3>Bitte korrigieren Sie folgende Angaben:</h3>
+          <ul></ul>
+        </div>
+        <p>Pflichtfelder sind mit <span class="required" aria-hidden="true">*</span><span class="visually-hidden">Sternchen</span> markiert.</p>
+
+        <div class="field">
+          <label for="co-name">Vor- und Nachname <span class="required" aria-hidden="true">*</span></label>
+          <span class="hint" id="co-name-hint">Für Ihre Rechnung.</span>
+          <input type="text" id="co-name" name="name" autocomplete="name" aria-describedby="co-name-hint" data-required="Bitte geben Sie Ihren Namen ein." required>
+        </div>
+        <div class="field">
+          <label for="co-email">E-Mail-Adresse <span class="required" aria-hidden="true">*</span></label>
+          <span class="hint" id="co-email-hint">An diese Adresse senden wir Rechnung und Download-Link.</span>
+          <input type="email" id="co-email" name="email" autocomplete="email" aria-describedby="co-email-hint" data-required="Bitte geben Sie eine gültige E-Mail-Adresse ein." required>
+        </div>
+        <div class="field">
+          <label for="co-land">Land <span class="required" aria-hidden="true">*</span></label>
+          <span class="hint" id="co-land-hint">Für die korrekte Berechnung der Umsatzsteuer.</span>
+          <select id="co-land" name="land" autocomplete="country-name" aria-describedby="co-land-hint" data-required="Bitte wählen Sie Ihr Land." required>
+            <option value="">Bitte wählen</option>
+            <option>Österreich</option>
+            <option>Deutschland</option>
+            <option>Schweiz</option>
+            <option>Anderes Land</option>
+          </select>
+        </div>
+
+        <fieldset>
+          <legend>Zahlungsart <span class="required" aria-hidden="true">*</span></legend>
+          <div class="check">
+            <input type="radio" id="pay-card" name="zahlung" value="karte" data-required="Bitte wählen Sie eine Zahlungsart." required>
+            <label for="pay-card">Kreditkarte (abgewickelt über Stripe)</label>
+          </div>
+          <div class="check">
+            <input type="radio" id="pay-paypal" name="zahlung" value="paypal" required>
+            <label for="pay-paypal">PayPal</label>
+          </div>
+          <p class="hint">Ihre Zahlungsdaten geben Sie nur beim Zahlungsdienst ein. Wir bekommen keine Kartendaten.</p>
+        </fieldset>
+
+        <div class="check">
+          <input type="checkbox" id="co-lizenz" name="lizenz" data-required="Bitte akzeptieren Sie die Lizenzbedingungen." required>
+          <label for="co-lizenz">Ich akzeptiere die <a href="lizenz.html">Lizenzbedingungen</a>. Infos zum Datenschutz finde ich in der <a href="datenschutz.html#bestellung">Datenschutzerklärung</a>. <span class="required" aria-hidden="true">*</span></label>
+        </div>
+        <div class="check">
+          <input type="checkbox" id="co-ruecktritt" name="ruecktritt" data-required="Bitte stimmen Sie dem sofortigen Beginn der Lieferung zu." required>
+          <label for="co-ruecktritt">Ich möchte ausdrücklich, dass Sie sofort liefern (Download). Ich weiß, dass ich dadurch mein Rücktrittsrecht verliere (§&nbsp;18 Abs.&nbsp;1 Z&nbsp;11 FAGG). <a href="lizenz.html#ruecktritt">Mehr zum Rücktrittsrecht</a> <span class="required" aria-hidden="true">*</span></label>
+        </div>
+
+        <div class="btn-row">
+          <button type="submit" class="btn">Zahlungspflichtig bestellen</button>
+        </div>
+      </form>
+    </div>
+
+    <div id="checkout-success" class="success" hidden tabindex="-1">
+      <h2>Vielen Dank für Ihre Bestellung!</h2>
+      <p>In einem echten Shop würden Sie jetzt zum Zahlungsdienstleister weitergeleitet und erhielten danach Rechnung und Download-Link per E-Mail (Bestellsumme: <span id="order-sum"></span>).</p>
+      <p><strong>Demo:</strong> Es wurde keine Zahlung ausgelöst und es wurden keine Daten übertragen oder gespeichert.</p>
+    </div>
+  </section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <section aria-labelledby="f-hilfe">
+        <h2 id="f-hilfe">Hilfe &amp; Kontakt</h2>
+        <ul>
+          <li><a href="kontakt.html">Kontaktformular</a></li>
+          <li><a href="mailto:support@helixmayer-studios.example">support@helixmayer-studios.example</a></li>
+          <li><a href="barrierefreiheit.html#feedback">Barriere melden</a></li>
+        </ul>
+      </section>
+      <section aria-labelledby="f-recht">
+        <h2 id="f-recht">Rechtliches</h2>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+          <li><a href="lizenz.html">Lizenzbedingungen</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><a href="medien.html">Medien &amp; Lizenzen</a></li>
+          <li><button type="button" class="link-button" data-open-consent>Cookie-Einstellungen</button></li>
+        </ul>
+      </section>
+      <section aria-labelledby="f-studio">
+        <h2 id="f-studio">Helixmayer Studios GmbH</h2>
+        <p>Leuchtturmgasse 7<br>1060 Wien, Österreich</p>
+      </section>
+    </div>
+    <p class="fiktiv"><strong>Hinweis:</strong> Es handelt sich um ein fiktives Unternehmen – Studienprojekt im Rahmen der Lehrveranstaltung Daten- und Informatikrecht, TU Wien. Es werden keine echten Produkte verkauft; Formulare, Bestellungen und Zahlungen sind nur simuliert. Alle Unternehmensdaten sind erfunden.</p>
+  </div>
+</footer>
+
+<dialog id="cookie-dialog" aria-labelledby="cookie-title" aria-describedby="cookie-desc">
+  <h2 id="cookie-title">Cookies &amp; Datenschutz</h2>
+  <p id="cookie-desc">Wir speichern technisch notwendige Daten in Ihrem Browser, zum Beispiel für den Warenkorb. Wenn Sie zustimmen, verwenden wir zusätzlich das Statistik-Programm Matomo. So sehen wir, wie unsere Website genutzt wird. Sie können Ihre Auswahl jederzeit unter „Cookie-Einstellungen“ unten auf der Seite ändern. Mehr Infos in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
+  <div id="cookie-settings" hidden>
+    <div class="check">
+      <input type="checkbox" id="consent-notwendig" checked disabled>
+      <label for="consent-notwendig"><strong>Notwendig</strong> – Warenkorb und Ihre Cookie-Auswahl. Immer aktiv.</label>
+    </div>
+    <div class="check">
+      <input type="checkbox" id="consent-statistik">
+      <label for="consent-statistik"><strong>Statistik</strong> – Matomo (auf unserem eigenen Server, IP-Adresse gekürzt). Speicherdauer: 13 Monate.</label>
+    </div>
+    <button type="button" class="btn btn-secondary" id="consent-save">Auswahl speichern</button>
+  </div>
+  <div class="btn-row">
+    <button type="button" class="btn" id="consent-all">Alle akzeptieren</button>
+    <button type="button" class="btn" id="consent-necessary">Nur notwendige</button>
+    <button type="button" class="btn btn-secondary" id="consent-settings-toggle" aria-expanded="false" aria-controls="cookie-settings">Einstellungen</button>
+  </div>
+</dialog>
+<div id="live-status" class="visually-hidden" role="status" aria-live="polite"></div>
+<script src="js/main.js" defer></script>
+</body>
+</html>
